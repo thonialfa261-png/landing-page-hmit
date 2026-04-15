@@ -1,0 +1,188 @@
+
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1400px !important; 
+    }
+}
+
+.hero-section {
+    padding: 100px 0;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+.display-3 {
+    font-size: 4.5rem;
+    line-height: 1.1;
+}
+
+.nav-link {
+    font-size: 0.95rem;
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+    color: #444 !important;
+}
+
+.navbar .container {
+    max-width: 1400px;
+}
+
+.navbar-nav {
+    margin-right: 10px;
+}
+
+.card-dept {
+    transition: all 0.3s ease;
+    border-radius: 20px !important;
+    border: none !important;
+}
+
+.card-dept:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+.icon-box {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#acara .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#acara .card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1) !important;
+}
+
+#stats {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    position: relative;
+    z-index: 1;
+}
+
+#stats h2 {
+    text-shadow: 0 0 15px rgba(255, 107, 53, 0.3);
+}
+
+.card-social {
+    transition: all 0.3s ease;
+}
+
+.card-social:hover {
+    background-color: #fafafa;
+    transform: translateY(-5px);
+}
+
+.social-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    background-color: #f8f9fa;
+    transition: all 0.3s ease;
+}
+
+.card-social:hover .instagram { background-color: #E1306C; color: white; }
+.card-social:hover .youtube { background-color: #FF0000; color: white; }
+.card-social:hover .linkedin { background-color: #0077B5; color: white; }
+.card-social:hover .tiktok { background-color: #000000; color: white; }
+
+section {
+    padding-top: 100px !important;
+    padding-bottom: 100px !important;
+    position: relative;
+    overflow: hidden;
+}
+
+#stats {
+    padding-top: 60px !important;
+    padding-bottom: 60px !important;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+section h2 {
+    margin-bottom: 50px;
+}
+
+@media (max-width: 768px) {
+    section {
+        padding-top: 60px !important;
+        padding-bottom: 60px !important;
+    }
+}
+
+#home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-bottom: 0 !important; 
+    margin-bottom: 0 !important;
+}
+
+#departemen {
+    margin-top: 0 !important;
+    padding-top: 80px !important; 
+}
+
+#home img.img-fluid {
+    max-height: 80vh;
+    margin-bottom: -20px;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+section {
+    padding-top: 180px !important;
+    padding-bottom: 180px !important;
+    overflow: hidden;
+}
+
+#stats {
+    padding-top: 100px !important;
+    padding-bottom: 100px !important;
+    margin-top: 80px; 
+    margin-bottom: 80px;
+}
+
+#socials {
+    padding-top: 100px !important;
+    margin-top: 80px;
+}
+
+section h2 {
+    margin-bottom: 45px !important;
+}
+
+.py-5, .mt-5 {
+    margin-top: 0 !important;
+}
+
+@media (max-width: 768px) {
+    section {
+        padding-top: 60px !important;
+        padding-bottom: 60px !important;
+    }
+    #stats {
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+}
